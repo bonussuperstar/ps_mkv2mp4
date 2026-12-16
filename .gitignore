@@ -1,0 +1,22 @@
+# Carpeta de distribució, compilació i binaris locals
+/dist/
+/dist/**
+
+# Binaris externs de FFmpeg (evita pujar executables pesants al repositori)
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+
+# Fitxers multimèdia de prova i sortides generades
+*.mkv
+*.mp4
+*.log
+
+# Fitxers temporals de Windows i editors
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+.vscode/
+ps-mkv2mp4.ps2exe.json
+dist/*
